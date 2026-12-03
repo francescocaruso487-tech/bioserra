@@ -2,7 +2,7 @@
 id: calendario_lunare
 label: Calendario Lunare
 categoria: biodinamica
-aggiornato: 2026-12-01
+aggiornato: 2026-12-03
 pdf_count: 9
 ---
 
