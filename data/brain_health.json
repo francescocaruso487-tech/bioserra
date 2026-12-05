@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-04T03:07:18.950558+00:00",
+  "lastUpdate": "2026-12-05T10:38:38.608004+00:00",
   "analisi": {
     "totale_voci": 343,
     "pipeline_v25_fulltext": 79,
@@ -155,41 +155,41 @@
       "it": 79
     },
     "chunk_progresso_doc_con_dato": 28,
-    "chunk_progresso_totale_tradotti": 1674,
+    "chunk_progresso_totale_tradotti": 1686,
     "chunk_progresso_totale_chunk": 439,
     "chunk_progresso_anomalie": [
       {
         "id": "pdf_5",
         "chunk_progresso": {
-          "tradotti": 146,
+          "tradotti": 147,
           "totale": 8
         }
       },
       {
         "id": "pdf_7",
         "chunk_progresso": {
-          "tradotti": 33,
+          "tradotti": 34,
           "totale": 14
         }
       },
       {
         "id": "pdf_298",
         "chunk_progresso": {
-          "tradotti": 146,
+          "tradotti": 147,
           "totale": 13
         }
       },
       {
         "id": "pdf_299",
         "chunk_progresso": {
-          "tradotti": 137,
+          "tradotti": 138,
           "totale": 6
         }
       },
       {
         "id": "pdf_323",
         "chunk_progresso": {
-          "tradotti": 144,
+          "tradotti": 145,
           "totale": 4
         }
       },
@@ -231,7 +231,7 @@
       {
         "id": "pdf_335",
         "chunk_progresso": {
-          "tradotti": 123,
+          "tradotti": 124,
           "totale": 21
         }
       },
@@ -245,29 +245,36 @@
       {
         "id": "pdf_352",
         "chunk_progresso": {
-          "tradotti": 281,
+          "tradotti": 283,
           "totale": 116
         }
       },
       {
         "id": "pdf_17",
         "chunk_progresso": {
-          "tradotti": 6,
+          "tradotti": 7,
           "totale": 4
         }
       },
       {
         "id": "pdf_21",
         "chunk_progresso": {
-          "tradotti": 143,
+          "tradotti": 144,
           "totale": 23
         }
       },
       {
         "id": "pdf_85",
         "chunk_progresso": {
-          "tradotti": 151,
+          "tradotti": 152,
           "totale": 18
+        }
+      },
+      {
+        "id": "pdf_18",
+        "chunk_progresso": {
+          "tradotti": 4,
+          "totale": 3
         }
       },
       {
@@ -285,7 +292,7 @@
       "it": 79
     },
     "chunk_progresso_doc_con_dato": 28,
-    "chunk_progresso_totale_tradotti": 1674,
+    "chunk_progresso_totale_tradotti": 1686,
     "chunk_progresso_totale_chunk": 439
   },
   "connessioni": {
