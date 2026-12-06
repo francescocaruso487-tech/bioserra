@@ -2,7 +2,7 @@
 id: compostaggio_organico
 label: Compostaggio Organico
 categoria: suolo
-aggiornato: 2026-12-05
+aggiornato: 2026-12-06
 pdf_count: 6
 ---
 
