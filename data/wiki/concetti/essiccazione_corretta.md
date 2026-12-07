@@ -2,7 +2,7 @@
 id: essiccazione_corretta
 label: Essiccazione Corretta
 categoria: raccolta
-aggiornato: 2026-12-06
+aggiornato: 2026-12-07
 pdf_count: 0
 ---
 
