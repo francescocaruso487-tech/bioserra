@@ -111,6 +111,8 @@ Tradotto in italiano da: EN | Script: traduci_testi.py
 
 Tradotto in italiano da: EN | Script: traduci_testi.py
 
+Tradotto in italiano da: EN | Script: traduci_testi.py
+
 Tradotto in italiano da: ALTRO | Script: traduci_testi.py
 
 Tradotto in italiano da: ALTRO | Script: traduci_testi.py
@@ -199,6 +201,7 @@ pag.
  20
 
 2    CONVERSIONE DELLA CORRENTE ELETTRICA . . . . . . . . . . . . . .
+
 
 
  22
@@ -331,6 +334,7 @@ Il valore massimo si otterrà per uno sfasamento nullo, il valore minimo (cioè 
 
 XVIII.1.5
 
+
 U<sub>m</sub> = U<sub>iM</sub> (1 + cos α) / 2π
 
 Naturalmente anche per gli SCR la presenza di un carico ohmico-induttivo comporta delle variazioni sul loro funzionamento alterando quello che sono le forme d'onda delle tensioni risultanti applicate ai carichi. Tipicamente, a causa della forza elettromotrice indotta, la corrente nel carico risulta ritardata in partenza rispetto all’impulso applicato, ma prolungata durante la fase di estinzione. L’annullamento della corrente avviene quando la tensione applicata, peraltro già di valore negativo, equilibra il valore della tensione di autoinduzione del carico: in quell’istante, annullandosi il valore della corrente, il dispositivo passa allo stato di interdizione. È necessario limitare, principalmente tramite diodi di ricircolo, questo inconveniente, perché si potrebbe arrivare alla condizione limite per la quale con carichi fortemente induttivi risulterebbe impossibile effettuare una buona regolazione della tensione in uscita.
@@ -452,6 +456,7 @@ Il **DIAC** altro non è che un dispositivo a semiconduttore bidirezionale che b
 
 |-------------|------------------------------------------|----------------------------------|--------------------------------|--------------------------------------|
 | TYN 1006    | 1000                                     | 15                               | 1,5                            | 70 |
+
 
 
 
@@ -602,6 +607,7 @@ La **Fig. XVIII.1.9** evidenzia la caratteristica corrente-tensione di questi pa
 **Fig. XVIII.1.9** Caratteristica corrente-tensione di un TRIAC.
 
 Dall’analisi della **Fig. XVIII.1.9** si evidenzia che il TRIAC opera in maniera simile al dispositivo SCR, ma consente alla corrente di scorrere in entrambe le direzioni; pertanto, per analogia, anche questo dispositivo entra in conduzione quando la tensione ai suoi estremi supera il valore della tensione di *breakover*, anche se quest’ultima è in realtà la tensione limite di funzionamento e, pertanto, non viene considerata nelle normali operazioni di funzionamento.
+
 
 
 
@@ -766,6 +772,7 @@ Il GTO viene progettato con particolare attenzione al drogaggio e alla struttura
 
 
 
+
 Ne consegue che il dispositivo NPN passa nello stato di interdizione, e di conseguenza anche quello PNP.
 
 
@@ -884,6 +891,7 @@ Il transistor IGBT si differenzia dal normale MOSFET in quanto il substrato epit
 
 
 La **Fig. XVIII.1.18** mostra chiaramente la caduta di tensione diretta ai capi dei MOSFET e degli IGBT evidenziando, nel caso dei MOSFET, una relazione diretta tra la corrente che percorre il dispositivo e la tensione ai suoi capi.
+
 
 
 
@@ -1056,6 +1064,7 @@ Uno dei parametri messi in evidenza nei succitati dispositivi è il **dU/dt**, o
 
 
 
+
 ELETTRONICA DI POTENZA
 XVIII-19
 
@@ -1118,6 +1127,7 @@ Se si considera un inverter avente un valore di **dU/dt** pari a **kV/µs** coll
 **dU/dt = 16 A**
 
 **dU/dt**
+
 
 
 
