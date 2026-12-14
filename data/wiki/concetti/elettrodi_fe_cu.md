@@ -2,7 +2,7 @@
 id: elettrodi_fe_cu
 label: Elettrodi Fe-Cu
 categoria: elettrocultura
-aggiornato: 2026-12-13
+aggiornato: 2026-12-14
 pdf_count: 10
 ---
 
