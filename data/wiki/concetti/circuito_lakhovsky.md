@@ -2,7 +2,7 @@
 id: circuito_lakhovsky
 label: Circuito di Lakhovsky
 categoria: elettrocultura
-aggiornato: 2026-12-14
+aggiornato: 2026-12-16
 pdf_count: 10
 ---
 
