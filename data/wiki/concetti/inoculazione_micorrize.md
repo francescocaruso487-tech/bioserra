@@ -2,7 +2,7 @@
 id: inoculazione_micorrize
 label: Inoculazione Micorrize
 categoria: suolo
-aggiornato: 2026-12-14
+aggiornato: 2026-12-16
 pdf_count: 1
 ---
 
