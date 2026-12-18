@@ -2,7 +2,7 @@
 id: acqua_magnetizzata
 label: Acqua Magnetizzata
 categoria: elettrocultura
-aggiornato: 2026-12-17
+aggiornato: 2026-12-18
 pdf_count: 10
 ---
 
