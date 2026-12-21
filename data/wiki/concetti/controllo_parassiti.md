@@ -2,7 +2,7 @@
 id: controllo_parassiti
 label: Controllo Parassiti Naturale
 categoria: fitosanitario
-aggiornato: 2026-12-20
+aggiornato: 2026-12-21
 pdf_count: 10
 ---
 
