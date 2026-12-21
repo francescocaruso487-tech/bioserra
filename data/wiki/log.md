@@ -182,9 +182,9 @@
 - PDF nella knowledge base: 341
 - Concetti: 15
 
-## [2026-12-20 10:40 UTC] aggiornamento
+## [2026-12-21 12:48 UTC] aggiornamento
 - Pagine aggiornate: 16
 - Errori: 0 (nessuno)
-- PDF nella knowledge base: 343
+- PDF nella knowledge base: 344
 - Concetti: 15
 
