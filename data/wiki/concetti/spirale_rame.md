@@ -2,7 +2,7 @@
 id: spirale_rame
 label: Spirale in Rame
 categoria: elettrocultura
-aggiornato: 2026-12-21
+aggiornato: 2026-12-22
 pdf_count: 10
 ---
 
