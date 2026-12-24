@@ -2,7 +2,7 @@
 id: antenna_terra
 label: Antenna di Terra
 categoria: elettrocultura
-aggiornato: 2026-12-23
+aggiornato: 2026-12-24
 pdf_count: 10
 ---
 
