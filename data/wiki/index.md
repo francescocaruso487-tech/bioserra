@@ -1,6 +1,6 @@
 # BioSerra Wiki — Indice
 
-> Aggiornato: 2026-12-24 | 15 concetti | Knowledge base Living Soil + Elettrocultura
+> Aggiornato: 2026-12-25 | 15 concetti | Knowledge base Living Soil + Elettrocultura
 
 ## Panoramica
 - [Overview generale](sintesi/overview.md)
