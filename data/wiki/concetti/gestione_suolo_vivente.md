@@ -2,7 +2,7 @@
 id: gestione_suolo_vivente
 label: Suolo Vivente
 categoria: suolo
-aggiornato: 2026-12-25
+aggiornato: 2026-12-26
 pdf_count: 10
 ---
 
