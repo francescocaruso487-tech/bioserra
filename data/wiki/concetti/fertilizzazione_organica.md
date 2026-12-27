@@ -2,7 +2,7 @@
 id: fertilizzazione_organica
 label: Fertilizzazione Organica
 categoria: nutrizione
-aggiornato: 2026-12-26
+aggiornato: 2026-12-27
 pdf_count: 3
 ---
 
