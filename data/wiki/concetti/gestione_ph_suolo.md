@@ -2,7 +2,7 @@
 id: gestione_ph_suolo
 label: Gestione pH Suolo
 categoria: suolo
-aggiornato: 2026-12-26
+aggiornato: 2026-12-27
 pdf_count: 10
 ---
 
