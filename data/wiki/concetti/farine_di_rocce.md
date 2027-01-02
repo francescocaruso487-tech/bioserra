@@ -2,7 +2,7 @@
 id: farine_di_rocce
 label: Farine di Rocce
 categoria: nutrizione
-aggiornato: 2027-01-01
+aggiornato: 2027-01-02
 pdf_count: 0
 ---
 
