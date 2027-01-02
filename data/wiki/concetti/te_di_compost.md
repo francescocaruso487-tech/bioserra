@@ -2,7 +2,7 @@
 id: te_di_compost
 label: Te di Compost
 categoria: suolo
-aggiornato: 2027-01-01
+aggiornato: 2027-01-02
 pdf_count: 8
 ---
 
