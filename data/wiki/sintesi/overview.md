@@ -1,6 +1,6 @@
 ---
 tipo: overview
-aggiornato: 2027-01-01
+aggiornato: 2027-01-02
 ---
 
 # BioSerra — Knowledge Base Overview
